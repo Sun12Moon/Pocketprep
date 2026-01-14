@@ -1,4 +1,4 @@
-# 📱 PocketPrep AI – Your AI-Powered Pocket Interviewer
+# 📱 PocketPrep AI – AI-Powered Interview preparation app
 
 PocketPrep AI is a mobile application that helps users practice job interviews anytime, anywhere using AI-powered interviewer personas. Instead of relying on scheduled mock interviews or static question banks, users can interact with virtual HR managers, technical leads, and industry experts directly from their phone.
 
